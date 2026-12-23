@@ -54,7 +54,7 @@ jobs:
         run: npx quartz build
 
       - name: Encrypt site with Staticrypt
-        run: cd public && npx --yes staticrypt . -r -d . --short -p "${{ secrets.INDEX_KEY }}"
+        run: cd public && npx --yes staticrypt * -r -d . --short -p "${{ secrets.INDEX_KEY }}"
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
